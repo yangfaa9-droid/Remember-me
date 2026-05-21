@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DRINKS AND SWEETS - MENU</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Cairo', sans-serif;
+            background: #FAFAFA;
+            color: #1A1A1A;
+            line-height: 1.6;
+        }
+
+        .menu-container {
+            max-width: 500px;
+            margin: 0 auto;
+            background: #FFFFFF;
+            min-height: 100vh;
+            padding: 40px 30px;
+        }
+
+        /* ===== LOGO SECTION ===== */
+        .logo-section {
+            text-align: center;
+            margin-bottom: 35px;
+            padding-bottom: 25px;
+            border-bottom: 2px solid #1A1A1A;
+        }
+
+        .logo-subtitle {
+            font-family: 'Playfair Display', serif;
+            font-size: 10px;
+            font-weight: 400;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            color: #1A1A1A;
+            margin-bottom: 8px;
+        }
+
+        .logo-main {
+            font-family: 'Playfair Display', serif;
+            font-size: 52px;
+            font-weight: 700;
+            line-height: 0.9;
+            color: #1A1A1A;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 2px;
+        }
+
+        .logo-me {
+            letter-spacing: 2px;
+        }
+
+        .logo-nu {
+            letter-spacing: 2px;
+        }
+
+        .logo-b-circle {
+            display: inline-flex;
+            justify-content: center;
+            align-items: center;
+            width: 55px;
+            height: 55px;
+            border: 3px solid #1A1A1A;
+            border-radius: 50%;
+            font-size: 42px;
+            font-weight: 700;
+            margin-left: 3px;
+            position: relative;
+            top: -2px;
+        }
+
+        /* ===== SECTION HEADERS ===== */
+        .section-header {
+            background: #1A1A1A;
+            color: #FFFFFF;
+            padding: 8px 20px;
+            border-radius: 25px;
+            display: inline-block;
+            font-size: 14px;
+            font-weight: 600;
+            margin-bottom: 18px;
+            margin-top: 25px;
+        }
+
+        .section-header:first-of-type {
+            margin-top: 0;
+        }
+
+        /* ===== MENU ITEMS ===== */
+        .menu-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            padding: 7px 0;
+            border-bottom: 1px solid #E8E8E8;
+            position: relative;
+        }
+
+        .menu-item:last-child {
+            border-bottom: none;
+        }
+
+        .item-info {
+            flex: 1;
+        }
+
+        .item-name {
+            font-size: 14px;
+            font-weight: 600;
+            color: #1A1A1A;
+        }
+
+        .item-calories {
+            font-size: 10px;
+            font-weight: 300;
+            color: #888888;
+            margin-top: 1px;
+        }
+
+        .item-price {
+            font-size: 14px;
+            font-weight: 700;
+            color: #1A1A1A;
+            white-space: nowrap;
+            margin-right: 10px;
+        }
+
+        .price-symbol {
+            font-size: 11px;
+            margin-left: 2px;
+        }
+
+        /* ===== SPECIAL ITEM ===== */
+        .special-item .item-name {
+            color: #1A1A1A;
+            font-weight: 700;
+        }
+
+        /* ===== TWO COLUMN LAYOUT FOR DESSERTS & ICE CREAM ===== */
+        .two-column {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 0 20px;
+        }
+
+        .two-column .menu-item {
+            border-bottom: 1px solid #E8E8E8;
+        }
+
+        /* ===== DECORATIVE ELEMENTS ===== */
+        .sparkle {
+            position: absolute;
+            width: 16px;
+            height: 16px;
+        }
+
+        .sparkle-left {
+            left: -5px;
+            top: 50%;
+            transform: translateY(-50%);
+        }
+
+        .sparkle-right {
+            right: -5px;
+            top: 50%;
+            transform: translateY(-50%);
+        }
+
+        /* ===== FOOTER ===== */
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #E8E8E8;
+        }
+
+        .footer-text {
+            font-size: 10px;
+            color: #AAAAAA;
+            letter-spacing: 2px;
+        }
+
+        /* ===== PRINT STYLES ===== */
+        @media print {
+            body {
+                background: #FFFFFF;
+            }
+            .menu-container {
+                max-width: 100%;
+                margin: 0;
+                padding: 30px 25px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="menu-container">
+
+        <!-- LOGO -->
+        <div class="logo-section">
+            <div class="logo-subtitle">DRINKS AND SWEETS</div>
+            <div class="logo-main">
+                <span class="logo-me">ME</span>
+                <span class="logo-nu">NU</span>
+                <span class="logo-b-circle">B</span>
+            </div>
+        </div>
+
+        <!-- المشروبات الساخنة -->
+        <div style="text-align: center;">
+            <div class="section-header">المشروبات الساخنة</div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-info">
+                <div class="item-name">كابتشينو</div>
+                <div class="item-calories">150 سعرة</div>
+            </div>
+            <div class="item-price">13 <span class="price-symbol">﷼</span></div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-info">
+                <div class="item-name">سبانيش لاتيه</div>
+                <div class="item-calories">290 سعرة</div>
+            </div>
+            <div class="item-price">15 <span class="price-symbol">﷼</span></div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-info">
+                <div class="item-name">شوكولاتة ساخنة</div>
+                <div class="item-calories">280 سعرة</div>
+            </div>
+            <div class="item-price">15 <span class="price-symbol">﷼</span></div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-info">
+                <div class="item-name">شاي كوب رجاج (أحمر / أخضر)</div>
+                <div class="item-calories">2 سعرة</div>
+            </div>
+            <div class="item-price">7 <span class="price-symbol">﷼</span></div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-info">
+                <div class="item-name">إسبريسو</div>
+                <div class="item-calories">5 سعرة</div>
+            </div>
+            <div class="item-price">8 <span class="price-symbol">﷼</span></div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-info">
+                <div class="item-name">لاتيه ساخن</div>
+                <div class="item-calories">180 سعرة</div>
+            </div>
+            <div class="item-price">14 <span class="price-symbol">﷼</span></div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-info">
+                <div class="item-name">فلات وايت</div>
+                <div class="item-calories">130 سعرة</div>
+            </div>
+            <div class="item-price">13 <span class="price-symbol">﷼</span></div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-info">
+                <div class="item-name">شاي كوب رجاج (أحمر / أخضر)</div>
+                <div class="item-calories">7 سعرة</div>
+            </div>
+            <div class="item-price">7 <span class="price-symbol">﷼</span></div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-info">
+                <div class="item-name">أمريكانو ساخن</div>
+                <div class="item-calories">5 سعرة</div>
+            </div>
+            <div class="item-price">8 <span class="price-symbol">﷼</span></div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-info">
+                <div class="item-name">كورتادو</div>
+                <div class="item-calories">90 سعرة</div>
+            </div>
+            <div class="item-price">11 <span class="price-symbol">﷼</span></div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-info">
+                <div class="item-name">قهوة اليوم حار</div>
+                <div class="item-calories">5 سعرة</div>
+            </div>
+            <div class="item-price">9 <span class="price-symbol">﷼</span></div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-info">
+                <div class="item-name">إثيوبي V60</div>
+                <div class="item-calories">5 سعرة</div>
+            </div>
+            <div class="item-price">14 <span class="price-symbol">﷼</span></div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-info">
+                <div class="item-name">كولومبي V60</div>
+                <div class="item-calories">5 سعرة</div>
+            </div>
+            <div class="item-price">14 <span class="price-symbol">﷼</span></div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-info">
+                <div class="item-name">قهوة فرنسية</div>
+                <div class="item-calories">150 سعرة</div>
+            </div>
+            <div class="item-price">14 <span class="price-symbol">﷼</span></div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-info">
+                <div class="item-name">قهوة إيطالية</div>
+                <div class="item-calories">160 سعرة</div>
+            </div>
+            <div class="item-price">14 <span class="price-symbol">﷼</span></div>
+        </div>
+
+        <!-- المشروبات الباردة -->
+        <div style="text-align: center;">
+            <div class="section-header">المشروبات الباردة</div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-info">
+                <div class="item-name">سبانيش بارد</div>
+                <div class="item-calories">360 سعرة</div>
+            </div>
+            <div class="item-price">15 <span class="price-symbol">﷼</span></div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-info">
+                <div class="item-name">ماتشا</div>
+                <div class="item-calories">200 سعرة</div>
+            </div>
+            <div class="item-price">16 <span class="price-symbol">﷼</span></div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-info">
+                <div class="item-name">أمريكانو بارد</div>
+                <div class="item-calories">5 سعرة</div>
+            </div>
+            <div class="item-price">9 <span class="price-symbol">﷼</span></div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-info">
+                <div class="item-name">لاتيه بارد</div>
+                <div class="item-calories">190 سعرة</div>
+            </div>
+            <div class="item-price">14 <span class="price-symbol">﷼</span></div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-info">
+                <div class="item-name">قهوة اليوم بارد</div>
+                <div class="item-calories">5 سعرة</div>
+            </div>
+            <div class="item-price">10 <span class="price-symbol">﷼</span></div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-info">
+                <div class="item-name">إثيوبي V60</div>
+                <div class="item-calories">5 سعرة</div>
+            </div>
+            <div class="item-price">15 <span class="price-symbol">﷼</span></div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-info">
+                <div class="item-name">كولومبي V60</div>
+                <div class="item-calories">5 سعرة</div>
+            </div>
+            <div class="item-price">15 <span class="price-symbol">﷼</span></div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-info">
+                <div class="item-name">كركديه</div>
+                <div class="item-calories">80 سعرة</div>
+            </div>
+            <div class="item-price">11 <span class="price-symbol">﷼</span></div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-info">
+                <div class="item-name">عصير برتقال</div>
+                <div class="item-calories">120 سعرة</div>
+            </div>
+            <div class="item-price">9 <span class="price-symbol">﷼</span></div>
+        </div>
+
+        <div class="menu-item special-item">
+            <div class="item-info">
+                <div class="item-name">ماتشا فراولة</div>
+                <div class="item-calories">—</div>
+            </div>
+            <div class="item-price">20 <span class="price-symbol">﷼</span></div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-info">
+                <div class="item-name">موهيتو توت أحمر</div>
+                <div class="item-calories">160 سعرة</div>
+            </div>
+            <div class="item-price">13 <span class="price-symbol">﷼</span></div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-info">
+                <div class="item-name">موهيتو توت أسود</div>
+                <div class="item-calories">160 سعرة</div>
+            </div>
+            <div class="item-price">13 <span class="price-symbol">﷼</span></div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-info">
+                <div class="item-name">موهيتو توت أزرق</div>
+                <div class="item-calories">160 سعرة</div>
+            </div>
+            <div class="item-price">13 <span class="price-symbol">﷼</span></div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-info">
+                <div class="item-name">موهيتو باشن فروت</div>
+                <div class="item-calories">170 سعرة</div>
+            </div>
+            <div class="item-price">13 <span class="price-symbol">﷼</span></div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-info">
+                <div class="item-name">توكس قهوة</div>
+                <div class="item-calories">450 سعرة</div>
+            </div>
+            <div class="item-price">36 <span class="price-symbol">﷼</span></div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-info">
+                <div class="item-name">موكا بارد</div>
+                <div class="item-calories">300 سعرة</div>
+            </div>
+            <div class="item-price">14 <span class="price-symbol">﷼</span></div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-info">
+                <div class="item-name">ميلك شيك أوريو</div>
+                <div class="item-calories">520 سعرة</div>
+            </div>
+            <div class="item-price">14 <span class="price-symbol">﷼</span></div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-info">
+                <div class="item-name">ميلك شيك فانيلا</div>
+                <div class="item-calories">480 سعرة</div>
+            </div>
+            <div class="item-price">14 <span class="price-symbol">﷼</span></div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-info">
+                <div class="item-name">ميلك شيك سيكراز</div>
+                <div class="item-calories">560 سعرة</div>
+            </div>
+            <div class="item-price">15 <span class="price-symbol">﷼</span></div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-info">
+                <div class="item-name">ميلك شيك كيندر</div>
+                <div class="item-calories">550 سعرة</div>
+            </div>
+            <div class="item-price">15 <span class="price-symbol">﷼</span></div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-info">
+                <div class="item-name">ليمون نعناع</div>
+                <div class="item-calories">140 سعرة</div>
+            </div>
+            <div class="item-price">10 <span class="price-symbol">﷼</span></div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-info">
+                <div class="item-name">توكس كركديه</div>
+                <div class="item-calories">480 سعرة</div>
+            </div>
+            <div class="item-price">36 <span class="price-symbol">﷼</span></div>
+        </div>
+
+        <!-- الحلويات -->
+        <div style="text-align: center;">
+            <div class="section-header">الحلويات</div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-info">
+                <div class="item-name">كيكة بريميير</div>
+                <div class="item-calories">420 سعرة</div>
+            </div>
+            <div class="item-price">22 <span class="price-symbol">﷼</span></div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-info">
+                <div class="item-name">براوني</div>
+                <div class="item-calories">380 سعرة</div>
+            </div>
+            <div class="item-price">12 <span class="price-symbol">﷼</span></div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-info">
+                <div class="item-name">كوكيز كلاسيك</div>
+                <div class="item-calories">240 سعرة</div>
+            </div>
+            <div class="item-price">9 <span class="price-symbol">﷼</span></div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-info">
+                <div class="item-name">بودينغ نار</div>
+                <div class="item-calories">320 سعرة</div>
+            </div>
+            <div class="item-price">10 <span class="price-symbol">﷼</span></div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-info">
+                <div class="item-name">كيكة ليمز</div>
+                <div class="item-calories">390 سعرة</div>
+            </div>
+            <div class="item-price">20 <span class="price-symbol">﷼</span></div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-info">
+                <div class="item-name">كيكة البيكان</div>
+                <div class="item-calories">480 سعرة</div>
+            </div>
+            <div class="item-price">19 <span class="price-symbol">﷼</span></div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-info">
+                <div class="item-name">لافا كيك</div>
+                <div class="item-calories">510 سعرة</div>
+            </div>
+            <div class="item-price">22 <span class="price-symbol">﷼</span></div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-info">
+                <div class="item-name">تشيز كيك مدريد</div>
+                <div class="item-calories">440 سعرة</div>
+            </div>
+            <div class="item-price">22 <span class="price-symbol">﷼</span></div>
+        </div>
+
+        <!-- الآيسكريم -->
+        <div style="text-align: center;">
+            <div class="section-header">الآيسكريم</div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-info">
+                <div class="item-name">آيس كريم صغير</div>
+                <div class="item-calories">180 سعرة</div>
+            </div>
+            <div class="item-price">5 <span class="price-symbol">﷼</span></div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-info">
+                <div class="item-name">آيس كريم كبير</div>
+                <div class="item-calories">290 سعرة</div>
+            </div>
+            <div class="item-price">7 <span class="price-symbol">﷼</span></div>
+        </div>
+
+        <!-- FOOTER -->
+        <div class="footer">
+            <div class="footer-text">DRINKS AND SWEETS</div>
+        </div>
+
+    </div>
+</body>
+</html>
